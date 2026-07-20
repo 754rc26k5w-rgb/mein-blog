@@ -1,0 +1,12 @@
+{
+  "site_title": "Klar & Einfach",
+  "site_tagline": "Praktische Anleitungen für den Alltag",
+  "site_description": "Verständliche, praxisnahe Ratgeber-Artikel zu Alltagsfragen rund um Geld, Haushalt und Organisation.",
+  "niche_prompt": "Praktische Alltags-Ratgeber: Geld sparen, Haushalt organisieren, kleine Probleme im Alltag lösen. Zielgruppe: Menschen, die schnell eine konkrete, umsetzbare Antwort suchen, keine Grundsatzdiskussion.",
+  "language": "de",
+  "base_url": "https://DEIN-GITHUB-NAME.github.io/DEIN-REPO-NAME/",
+  "author": "Redaktion",
+  "articles_per_run": 1,
+  "adsense_client_id": "",
+  "amazon_affiliate_tag": ""
+}
