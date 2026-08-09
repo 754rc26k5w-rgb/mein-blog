@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="{{ config.language }}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}{{ config.site_title }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ config.site_description }}{% endblock %}">
+<link rel="stylesheet" href="/static/style.css">
+{% if config.adsense_client_id %}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ config.adsense_client_id }}" crossorigin="anonymous"></script>
+{% endif %}
+</head>
+<body>
+<header class="site-header">
+  <a class="site-title" href="/">{{ config.site_title }}</a>
+  <p class="site-tagline">{{ config.site_tagline }}</p>
+</header>
+<main>
+{% block content %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <p>&copy; {{ config.author }}</p>
+</footer>
+</body>
+</html>

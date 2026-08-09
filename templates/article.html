@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}{{ article.title }} – {{ config.site_title }}{% endblock %}
+{% block description %}{{ article.description }}{% endblock %}
+{% block content %}
+<article>
+  <h1>{{ article.title }}</h1>
+  <p class="article-meta">{{ article.date }}</p>
+  {% if article.tags %}
+  <ul class="article-tags">
+    {% for tag in article.tags %}<li>{{ tag }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+  <div class="article-body">
+    {{ article.html | safe }}
+  </div>
+  {% if config.adsense_client_id %}
+  <ins class="adsbygoogle" style="display:block" data-ad-client="{{ config.adsense_client_id }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  {% endif %}
+</article>
+<p><a href="/">&larr; Zurück zur Übersicht</a></p>
+{% endblock %}
